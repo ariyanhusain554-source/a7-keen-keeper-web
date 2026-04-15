@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Ayesha Rahman",
+    "picture": "https://randomuser.me/api/portraits/women/12.jpg",
+    "email": "ayesha.rahman@gmail.com",
+    "days_since_contact": 18,
+    "status": "overdue",
+    "tags": ["university", "close friend"],
+    "bio": "Met during university in Dhaka. We used to study late and grab coffee.",
+    "goal": 14,
+    "next_due_date": "2026-03-27"
+  },
+  {
+    "id": 2,
+    "name": "Tanvir Hasan",
+    "picture": "https://randomuser.me/api/portraits/men/34.jpg",
+    "email": "tanvir.hasan@yahoo.com",
+    "days_since_contact": 5,
+    "status": "on_track",
+    "tags": ["work", "gym buddy"],
+    "bio": "Colleague turned gym partner. Keeps me motivated to stay fit.",
+    "goal": 10,
+    "next_due_date": "2026-04-19"
+  },
+  {
+    "id": 3,
+    "name": "Nusrat Jahan",
+    "picture": "https://randomuser.me/api/portraits/women/45.jpg",
+    "email": "nusrat.jahan@hotmail.com",
+    "days_since_contact": 30,
+    "status": "overdue",
+    "tags": ["school", "old friend"],
+    "bio": "We grew up in the same neighborhood. Haven’t caught up in a while.",
+    "goal": 20,
+    "next_due_date": "2026-04-04"
+  },
+  {
+    "id": 4,
+    "name": "Imran Chowdhury",
+    "picture": "https://randomuser.me/api/portraits/men/52.jpg",
+    "email": "imran.c@gmail.com",
+    "days_since_contact": 2,
+    "status": "on_track",
+    "tags": ["startup", "networking"],
+    "bio": "Met at a startup event. We exchange ideas about tech and business.",
+    "goal": 7,
+    "next_due_date": "2026-04-19"
+  },
+  {
+    "id": 5,
+    "name": "Farhana Sultana",
+    "picture": "https://randomuser.me/api/portraits/women/29.jpg",
+    "email": "farhana.sultana@outlook.com",
+    "days_since_contact": 11,
+    "status": "due_soon",
+    "tags": ["family friend"],
+    "bio": "Family friend who always checks in during holidays and celebrations.",
+    "goal": 14,
+    "next_due_date": "2026-04-17"
+  },
+  {
+    "id": 6,
+    "name": "Rafiul Karim",
+    "picture": "https://randomuser.me/api/portraits/men/61.jpg",
+    "email": "rafiul.karim@gmail.com",
+    "days_since_contact": 40,
+    "status": "overdue",
+    "tags": ["travel", "adventure"],
+    "bio": "Travel buddy. We’ve explored multiple districts together.",
+    "goal": 30,
+    "next_due_date": "2026-03-15"
+  },
+  {
+    "id": 7,
+    "name": "Sadia Ahmed",
+    "picture": "https://randomuser.me/api/portraits/women/67.jpg",
+    "email": "sadia.ahmed@yahoo.com",
+    "days_since_contact": 8,
+    "status": "on_track",
+    "tags": ["book club"],
+    "bio": "We meet monthly to discuss books and share recommendations.",
+    "goal": 15,
+    "next_due_date": "2026-04-21"
+  },
+  {
+    "id": 8,
+    "name": "Mahmudul Islam",
+    "picture": "https://randomuser.me/api/portraits/men/73.jpg",
+    "email": "mahmudul.islam@gmail.com",
+    "days_since_contact": 22,
+    "status": "overdue",
+    "tags": ["freelance", "tech"],
+    "bio": "Freelancer friend. We collaborate occasionally on projects.",
+    "goal": 14,
+    "next_due_date": "2026-04-06"
+  }
+]
