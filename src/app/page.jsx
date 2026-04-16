@@ -7,6 +7,8 @@ const Home = () => {
     <div>
       <Navbar></Navbar>
       <Friends></Friends>
+
+      <h1>footer</h1>
     </div>
   );
 };
